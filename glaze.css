@@ -1,0 +1,50 @@
+.cake .glaze {
+    display: flex;
+    align-items: flex-start;
+    overflow: visible;
+    height: var(--glaze-height);
+    border-radius: 0.4rem;
+    position: relative;
+    bottom: 0.15rem;
+    margin-left: 0.1rem;
+    margin-right: 0.1rem;
+    z-index: 99;
+}
+
+.glaze > div {
+    background: var(--glaze);
+    border-bottom-left-radius: 2.1875rem;
+    border-bottom-right-radius: 2.1875rem;
+}
+
+.glaze > div:nth-child(1) {
+    width: var(--glaze-drop-width);
+    height: var(--glaze-drop1-height);
+    border-top-left-radius: 2.1875rem;
+}
+
+.glaze > div:nth-child(2) {
+    width: var(--glaze-drop-width);
+    height: var(--glaze-drop2-height);
+}
+
+.glaze > div:nth-child(3) {
+    width: var(--glaze-drop-width);
+    height: var(--glaze-drop3-height);
+}
+
+.glaze > div:nth-child(4) {
+    width: var(--glaze-drop-width);
+    height: var(--glaze-drop4-height);
+}
+
+.glaze > div:nth-child(5) {
+    width: var(--glaze-drop-width);
+    height: var(--glaze-drop5-height);
+}
+
+.glaze > div:nth-child(6) {
+    width: var(--glaze-drop-width);
+    height: var(--glaze-drop6-height);
+    border-top-right-radius: 2.1875rem;
+}

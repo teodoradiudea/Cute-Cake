@@ -1,0 +1,7 @@
+.cake .cream {
+    background-color: var(--cream);
+    height: var(--cream-height);
+    margin-left: 0.3rem;
+    margin-right: 0.3rem;
+    border-radius: 0.2rem;
+}

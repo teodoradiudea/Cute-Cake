@@ -1,0 +1,48 @@
+.tail {
+    position: relative;
+    height: var(--tail-height);
+    width: var(--tail-width);
+    background-color: transparent;
+    border-style: hidden hidden hidden solid;
+    border-color:var(--tail-cherry);
+    border-width: 0.1rem;
+    transform: rotate(45deg);
+    border-radius: 50%;
+    margin-bottom: -0.05rem;
+    margin-left: 0.8rem;
+    z-index: 101;
+}
+
+.cherry {
+  background-color: var(--cherry);
+  z-index: 100;
+}
+
+.cherry {
+  height: var(--cherry-height);
+  width: var(--cherry-width);
+  margin: -0.4rem auto -0.3rem auto;
+  clip-path: polygon(
+    32% 10%, 39% 12%, 46% 17%,
+    50% 22%, 54% 28%, 58% 31%, 62% 31%, 66% 29%, 70% 25%,
+    75% 22%, 82% 21%, 88% 23%, 93% 27%, 96% 33%,
+    98% 41%, 98% 50%, 96% 60%, 92% 69%,
+    86% 77%, 78% 84%, 68% 89%, 58% 91%, 48% 91%, 38% 89%, 28% 84%,
+    19% 77%, 12% 69%, 7% 60%, 4% 50%, 4% 41%, 6% 32%, 10% 24%, 16% 16%, 25% 10%
+  );
+  position: relative;
+}
+
+.wholecherry {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: url('wand.png'), auto;
+    position: relative;
+    z-index: 10;
+}
+
+.wholecherry:active, .wholecherry:hover {
+    cursor: url('wand.png'), auto;
+}

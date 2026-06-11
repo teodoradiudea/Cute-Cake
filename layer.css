@@ -1,0 +1,7 @@
+.cake .layer {
+    background-color: var(--layer);
+    height: var(--layer-height);
+    margin-left: 0.1rem;
+    margin-right: 0.1rem;
+    border-radius: 0.3rem;
+}

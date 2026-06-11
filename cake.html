@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cute Cake</title>
+    <link rel="icon" href="cake.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cherry.css">
+    <link rel="stylesheet" href="glaze.css">
+    <link rel="stylesheet" href="cream.css">
+    <link rel="stylesheet" href="choco.css">
+    <link rel="stylesheet" href="layer.css">
+</head>
+
+<body>
+    <div class="not-dropzone">Restricted zone!<br>(Cherries can't be dropped here)</div>
+    <button class="cake" id="cake">
+        <div class="wholecherry" id="wholecherry" draggable="true">
+            <span class="tail"></span>
+            <span class="cherry"></span>
+        </div>
+        <div class="dropzone"></div>
+        <div class="wrap">
+            <span class="glaze">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </span>
+        </div>
+        <div class="wrap">
+            <span class="layer"></span>
+        </div>
+        <div class="dropzone"></div>
+        <div class="dropzone" style="height: var(--dropzone-specific-height);"></div>
+        <div class="wrap">
+            <span class="cream"></span>
+        </div>
+        <div class="dropzone"></div>
+        <div class="wrap">
+            <span class="choco"></span>
+        </div>
+        <div class="dropzone"></div>
+        <div class="wrap">
+            <span class="cream"></span>
+        </div>
+        <div class="dropzone"></div>
+        <div class="wrap">
+            <span class="layer"></span>
+        </div>
+    </button>
+    <script src="draganddrop.js"></script>
+</body>
+</html>
